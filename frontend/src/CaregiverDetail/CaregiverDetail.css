@@ -1,0 +1,176 @@
+.caregiver-detail-shell {
+  margin: 2rem auto;
+  max-width: 840px;
+  background: linear-gradient(145deg, #fefefe 0%, #f9fbff 50%, #f4f7ff 100%);
+  border-radius: 14px;
+  padding: 1.8rem;
+  box-shadow: 0 14px 34px rgba(17, 40, 72, 0.18);
+  border: 1px solid #dee4f2;
+}
+
+.caregiver-detail-not-found {
+  text-align: center;
+}
+
+.caregiver-profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid #e4eaf8;
+}
+
+.caregiver-avatar {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #6f8dd8, #89b7f4);
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  display: grid;
+  place-content: center;
+  box-shadow: 0 8px 18px rgba(39, 92, 167, 0.24);
+}
+
+.caregiver-headline h1 {
+  margin: 0;
+  font-size: 2rem;
+  line-height: 1.2;
+  color: #183d76;
+}
+
+.caregiver-specialty {
+  margin: 0.35rem 0;
+  font-size: 1.05rem;
+  color: #2b4a7a;
+  font-weight: 500;
+}
+
+.caregiver-meta,
+.caregiver-rating {
+  margin: 0;
+  color: #63789f;
+  font-size: 0.94rem;
+}
+
+.caregiver-meta span {
+  margin-right: 0.45rem;
+}
+
+.caregiver-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.caregiver-detail-grid article {
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e8ecf6;
+  padding: 1rem;
+  box-shadow: 0 6px 14px rgba(43, 73, 123, 0.09);
+}
+
+.caregiver-detail-grid h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  color: #1f4f8f;
+}
+
+.caregiver-detail-grid p {
+  margin: 0.45rem 0;
+  color: #3e557f;
+  font-size: 0.95rem;
+}
+
+.button {
+  border: none;
+  border-radius: 999px;
+  padding: 0.72rem 1.2rem;
+  cursor: pointer;
+  color: #fff;
+  background: #3f70db;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  background: #2556b6;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(31, 63, 132, 0.2);
+}
+
+.button-secondary {
+  background: #8f97a6;
+}
+
+.button-back {
+  margin-bottom: 1rem;
+  background: #eef2f8;
+  color: #2b3e5f;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  width: fit-content;
+}
+
+.button-primary {
+  margin-top: 1rem;
+  width: 100%;
+  font-size: 1rem;
+  letter-spacing: 0.015em;
+}
+
+.button-book {
+  background: #00a86b;
+  margin-top: 0.7rem;
+}
+
+.button-book:hover {
+  background: #0c8f64;
+}
+
+.caregiver-detail-message {
+  margin-top: 1rem;
+  color: #0f5132;
+  background: #d1e7dd;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.caregiver-booking-summary {
+  margin-top: 1rem;
+  padding: 1.2rem;
+  border: 1px solid #d9e3f5;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #f8fbff 0%, #eef6ff 100%);
+  box-shadow: 0 10px 24px rgba(31, 79, 143, 0.08);
+}
+
+.caregiver-booking-summary h2 {
+  margin: 0 0 0.8rem;
+  color: #1f4f8f;
+  font-size: 1.2rem;
+}
+
+.caregiver-booking-summary p {
+  margin: 0.4rem 0;
+  color: #3e557f;
+}
+
+@media (max-width: 720px) {
+  .caregiver-detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .caregiver-profile {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .caregiver-avatar {
+    width: 72px;
+    height: 72px;
+    font-size: 1.7rem;
+  }
+}

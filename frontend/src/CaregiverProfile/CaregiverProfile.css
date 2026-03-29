@@ -1,0 +1,162 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  --caregiver-bg: #fffaf3;
+  --caregiver-surface: rgba(255, 255, 255, 0.92);
+  --caregiver-ink: #1f2836;
+  --caregiver-muted: #58657a;
+  --caregiver-line: rgba(223, 206, 190, 0.9);
+  --caregiver-peach: #ff7a45;
+  --caregiver-peach-deep: #db5f2f;
+  --caregiver-teal: #1f9f90;
+  --caregiver-shadow: 0 24px 50px rgba(30, 37, 48, 0.12);
+}
+
+.caregiver-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top left, rgba(255, 226, 212, 0.95), transparent 30%),
+    radial-gradient(circle at right 18%, rgba(217, 246, 240, 0.95), transparent 28%),
+    var(--caregiver-bg);
+  color: var(--caregiver-ink);
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.caregiver-glow {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(10px);
+  pointer-events: none;
+}
+
+.caregiver-glow-one {
+  top: -5rem;
+  right: -4rem;
+  width: 18rem;
+  height: 18rem;
+  background: rgba(255, 122, 69, 0.2);
+}
+
+.caregiver-glow-two {
+  bottom: -6rem;
+  left: -5rem;
+  width: 20rem;
+  height: 20rem;
+  background: rgba(31, 159, 144, 0.16);
+}
+
+.caregiver-container {
+  position: relative;
+  width: min(980px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: clamp(2rem, 5vw, 4rem) 0;
+}
+
+.caregiver-intro {
+  max-width: 40rem;
+  margin-bottom: 1.5rem;
+}
+
+.caregiver-kicker {
+  margin: 0 0 0.75rem;
+  color: var(--caregiver-teal);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.caregiver-intro h1 {
+  margin: 0;
+  font-family: "Fraunces", serif;
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.05;
+}
+
+.caregiver-intro p {
+  margin: 1rem 0 0;
+  color: var(--caregiver-muted);
+  line-height: 1.75;
+}
+
+.caregiver-form-card {
+  border: 1px solid var(--caregiver-line);
+  border-radius: 30px;
+  padding: clamp(1.3rem, 3vw, 2rem);
+  background: var(--caregiver-surface);
+  box-shadow: var(--caregiver-shadow);
+  backdrop-filter: blur(6px);
+}
+
+.caregiver-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.caregiver-field {
+  display: grid;
+  gap: 0.5rem;
+  font-weight: 600;
+}
+
+.caregiver-field input,
+.caregiver-field select {
+  width: 100%;
+  border: 1px solid var(--caregiver-line);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  font: inherit;
+  color: var(--caregiver-ink);
+  background: rgba(255, 255, 255, 0.92);
+  outline: none;
+}
+
+.caregiver-field input:focus,
+.caregiver-field select:focus {
+  border-color: rgba(31, 159, 144, 0.55);
+  box-shadow: 0 0 0 4px rgba(31, 159, 144, 0.12);
+}
+
+.caregiver-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.caregiver-link {
+  color: var(--caregiver-teal);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.caregiver-submit {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.9rem 1.3rem;
+  color: #fff;
+  background: linear-gradient(145deg, var(--caregiver-peach), var(--caregiver-peach-deep));
+  box-shadow: 0 14px 28px rgba(255, 122, 69, 0.24);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .caregiver-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .caregiver-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .caregiver-submit {
+    width: 100%;
+  }
+}

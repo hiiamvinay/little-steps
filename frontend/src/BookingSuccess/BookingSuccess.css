@@ -1,0 +1,88 @@
+.booking-success-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: radial-gradient(circle at top left, rgba(255, 226, 212, 0.95), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(217, 246, 240, 0.95), transparent 28%), #fffaf3;
+}
+
+.booking-success-card {
+  width: min(560px, 100%);
+  padding: 2rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(223, 206, 190, 0.9);
+  box-shadow: 0 24px 50px rgba(30, 37, 48, 0.12);
+}
+
+.booking-success-kicker {
+  margin: 0 0 0.75rem;
+  color: #1f9f90;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.booking-success-card h1 {
+  margin: 0;
+  color: #1f2836;
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  line-height: 1.15;
+}
+
+.booking-success-copy {
+  margin: 1rem 0 0;
+  color: #58657a;
+  line-height: 1.7;
+}
+
+.booking-success-summary {
+  margin-top: 1.5rem;
+  padding: 1rem 1.1rem;
+  border-radius: 18px;
+  background: #fff7ef;
+  border: 1px solid #f2dac6;
+}
+
+.booking-success-summary p {
+  margin: 0.35rem 0;
+  color: #3f4958;
+}
+
+.booking-success-actions {
+  display: flex;
+  gap: 0.85rem;
+  margin-top: 1.5rem;
+}
+
+.booking-success-button {
+  flex: 1;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.9rem 1.1rem;
+  border-radius: 999px;
+  border: none;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.booking-success-primary {
+  color: #fff;
+  background: linear-gradient(145deg, #ff7a45, #db5f2f);
+}
+
+.booking-success-secondary {
+  color: #1f2836;
+  background: #e8f5f2;
+}
+
+@media (max-width: 640px) {
+  .booking-success-actions {
+    flex-direction: column;
+  }
+}
